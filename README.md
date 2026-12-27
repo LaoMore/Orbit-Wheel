@@ -16,6 +16,8 @@ Orbit Wheel 是一款桌面应用启动器。把常用应用放在固定的八�
 
 在设置中可以调整轮盘大小、长按时间和移动容差。需要长按右键拖动画面时，可从菜单栏或托盘暂停轮盘。
 
+<img width="490" height="466" alt="截屏2026-12-24 16 27 42" src="https://github.com/user-attachments/assets/68a3ad7b-81cf-4a01-87b5-ff5487f663a3" />
+
 ## 安装与卸载
 
 | 平台 | 安装 | 卸载 |
